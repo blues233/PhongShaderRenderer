@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "00_GLFW", "GLFW\GLFW.vcxproj", "{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "00_GLAD", "GLAD\GLAD.vcxproj", "{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "解决方案项", "解决方案项", "{CF5DFB12-2AE9-4E1B-9539-33A2404ED901}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PhongShadingRenderer", "PhongShadingRenderer\PhongShadingRenderer.vcxproj", "{1E602DA2-E9C4-429C-A872-CCEE1971C83C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Debug|x64.ActiveCfg = Debug|x64
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Debug|x64.Build.0 = Debug|x64
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Debug|x86.ActiveCfg = Debug|Win32
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Debug|x86.Build.0 = Debug|Win32
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Release|x64.ActiveCfg = Release|x64
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Release|x64.Build.0 = Release|x64
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Release|x86.ActiveCfg = Release|Win32
+		{AFC7D9BA-96D1-433C-93A2-AEB12CFFDE00}.Release|x86.Build.0 = Release|Win32
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Debug|x64.ActiveCfg = Debug|x64
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Debug|x64.Build.0 = Debug|x64
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Debug|x86.ActiveCfg = Debug|Win32
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Debug|x86.Build.0 = Debug|Win32
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Release|x64.ActiveCfg = Release|x64
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Release|x64.Build.0 = Release|x64
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Release|x86.ActiveCfg = Release|Win32
+		{C96F9BF4-A4C9-4D72-BB7A-3D2F8BEC9F10}.Release|x86.Build.0 = Release|Win32
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Debug|x64.ActiveCfg = Debug|x64
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Debug|x64.Build.0 = Debug|x64
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Debug|x86.ActiveCfg = Debug|Win32
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Debug|x86.Build.0 = Debug|Win32
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Release|x64.ActiveCfg = Release|x64
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Release|x64.Build.0 = Release|x64
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Release|x86.ActiveCfg = Release|Win32
+		{1E602DA2-E9C4-429C-A872-CCEE1971C83C}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22C74835-A991-4B35-844B-8982EB7E4142}
+	EndGlobalSection
+EndGlobal

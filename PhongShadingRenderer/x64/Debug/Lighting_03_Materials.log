@@ -1,0 +1,19 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: 中间目录(x64\Debug\)包含从另一个项目(GettingStarted_07_Coordinate_Systems.vcxproj, GettingStarted_04_Shaders.vcxproj, GettingStarted_05 Textures.vcxproj, GettingStarted_06_Transformations.vcxproj, Lighting_01_Color.vcxproj, Lighting_02_basicLighting.vcxproj, Test.vcxproj, TestCopy.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  Demo.cpp
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(306,22): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(333,21): warning C4244: “=”: 从“double”转换到“T”，可能丢失数据
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(333,21): warning C4244:         with
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(333,21): warning C4244:         [
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(333,21): warning C4244:             T=float
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(333,21): warning C4244:         ]
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(334,21): warning C4244: “=”: 从“double”转换到“T”，可能丢失数据
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(334,21): warning C4244:         with
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(334,21): warning C4244:         [
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(334,21): warning C4244:             T=float
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(334,21): warning C4244:         ]
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(335,21): warning C4244: “=”: 从“double”转换到“T”，可能丢失数据
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(335,21): warning C4244:         with
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(335,21): warning C4244:         [
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(335,21): warning C4244:             T=float
+D:\Work\Projects\LearnOpenGL\LearnOpenGL\Lighting_03_Materials\src\Demo.cpp(335,21): warning C4244:         ]
+  Lighting_03_Materials.vcxproj -> D:\Work\Projects\LearnOpenGL\LearnOpenGL\x64\Debug\Lighting_03_Materials.exe
